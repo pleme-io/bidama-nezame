@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "bluefile_b3": "b3:1badbaf6f267db6fb262967f7546c11fb915e4457a834da902eee34f8f90ed30",
+  "bluefile_b3": "b3:8b27513e8aa17c74109222cabcc9ad8e14b4e80dc4080c348c8874b71330e876",
   "manifest": {
     "schema": 1,
     "name": "bidama-nezame",
@@ -19,7 +19,8 @@
         "inputs": [
           "bidamas",
           "heni"
-        ]
+        ],
+        "stage": "ci"
       }
     },
     "apps": {},
